@@ -1,0 +1,72 @@
+# AI Employee Framework
+
+> **Build production-ready AI Employees in minutes.**
+
+AI Employee Framework is an open-source, model-agnostic framework for creating autonomous AI employees that integrate with enterprise tools, communicate across multiple channels, and execute real business workflows.
+
+Instead of building AI agents from scratch, developers can create complete AI employees with memory, tools, MCP integration, multi-LLM support, dashboards, and deployment pipelines.
+
+## Why AI Employee Framework?
+
+Modern AI applications need more than a prompt.
+
+An AI employee should be able to:
+
+* Connect to enterprise systems
+* Remember previous conversations
+* Use external tools
+* Collaborate with other AI employees
+* Work across multiple communication channels
+* Be deployed locally or in the cloud
+
+AI Employee Framework provides these capabilities out of the box.
+
+## Features
+
+* Multi-LLM Support (OpenAI, Claude, Gemini, Ollama and more)
+* Model-agnostic architecture
+* MCP (Model Context Protocol) support
+* Long-term and short-term memory
+* RAG integration
+* Tool calling
+* Docker deployment
+* REST API
+* CLI
+* Web Dashboard
+* Plugin System
+* Multi-agent collaboration
+* Human approval workflows
+* Voice support
+* WhatsApp, Slack, Discord and Email integrations
+
+## Example
+
+```bash
+npx create-ai-employee customer-support
+```
+
+The framework automatically configures:
+
+* Memory
+* LLM Provider
+* MCP
+* Knowledge Base
+* Tool Registry
+* Dashboard
+* API
+* Docker
+* Monitoring
+
+Your AI employee is ready in minutes.
+
+## Vision
+
+Our mission is to become the open standard for building AI employees.
+
+Developers should be able to create, deploy and scale intelligent digital workers without being locked into a single AI provider.
+
+## License
+
+MIT License
+
+Community contributions are welcome.
