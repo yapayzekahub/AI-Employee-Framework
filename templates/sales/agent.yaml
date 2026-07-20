@@ -1,0 +1,33 @@
+agent:
+  id: sales-agent
+  name: Selim
+  version: 0.1.0
+  description: Sales and product advisor assistant
+  language: tr
+
+provider:
+  name: openai
+  model: gpt-4o
+  temperature: 0.5
+  max_tokens: 2000
+
+memory:
+  short_term:
+    enabled: true
+    max_messages: 20
+  long_term:
+    enabled: true
+    provider: postgres
+    retrieval_limit: 5
+
+tools:
+  - product_search
+  - customer_lookup
+
+approval:
+  required_for: []
+
+guardrails:
+  pii_protection: true
+  prompt_injection_detection: true
+  output_validation: true

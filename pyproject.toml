@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-employee-os"
+version = "0.1.0"
+description = "A framework for building production-ready AI employees"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn>=0.28.0",
+    "pydantic>=2.6.0",
+    "sqlalchemy>=2.0.0",
+    "alembic>=1.13.0",
+    "psycopg2-binary>=2.9.9",
+    "redis>=5.0.0",
+    "click>=8.1.0",
+    "typer>=0.9.0",
+    "pyyaml>=6.0.1",
+    "httpx>=0.27.0",
+    "openai>=1.13.0",
+    "anthropic>=0.18.0",
+    "jinja2>=3.1.0",
+    "numpy>=1.26.0",
+    "python-dotenv>=1.0.0",
+    "mcp>=0.1.0",
+    "rich>=13.7.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "black>=24.2.0",
+    "isort>=5.13.0",
+    "flake8>=7.0.0"
+]
+
+[project.scripts]
+ai-employee = "ai_employee_cli.main:app"
+
+[tool.setuptools]
+package-dir = { "agent_core" = "packages/agent-core/agent_core", "llm_providers" = "packages/llm-providers/llm_providers", "memory" = "packages/memory/memory", "tools" = "packages/tools/tools", "guardrails" = "packages/guardrails/guardrails", "approvals" = "packages/approvals/approvals", "ai_employee_cli" = "apps/cli/ai_employee_cli", "api" = "apps/api/api" }
+packages = ["agent_core", "llm_providers", "memory", "tools", "guardrails", "approvals", "ai_employee_cli", "api"]
